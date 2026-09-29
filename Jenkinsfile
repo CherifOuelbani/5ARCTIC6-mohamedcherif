@@ -3,13 +3,6 @@ pipeline {
 
     stages {
 
-        stage('Checkout') {
-            steps {
-                git branch: 'main',
-                    url: 'https://github.com/CherifOuelbani/5ARCTIC6-mohamedcherif.git'
-            }
-        }
-
         stage('Build & Deploy') {
             steps {
                 sh '''
