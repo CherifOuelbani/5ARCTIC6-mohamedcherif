@@ -5,7 +5,8 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/Alaa-Rami/DevOps-AppGestionDesProjets.git'
+                git branch: 'main',
+                    url: 'https://github.com/CherifOuelbani/5ARCTIC6-mohamedcherif.git'
             }
         }
 
